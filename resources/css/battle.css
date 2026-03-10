@@ -1,0 +1,20 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #1a202c; color: #e2e8f0; padding: 2rem; margin: 0; }
+.container { max-width: 900px; margin: 0 auto; background-color: #2d3748; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); }
+h1, h2, h3 { color: #f7fafc; text-align: center; }
+
+.winner-banner { background-color: #2f855a; color: white; padding: 1rem; text-align: center; border-radius: 8px; font-size: 1.5rem; font-weight: bold; margin-bottom: 2rem; box-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+.draw-banner { background-color: #b7791f; } /* Orange for a draw */
+
+.stats-grid { display: flex; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
+.character-card { background-color: #4a5568; padding: 1.5rem; border-radius: 8px; width: 50%; border-top: 4px solid #e2e8f0; }
+.character-card h3 { margin-top: 0; border-bottom: 1px solid #718096; padding-bottom: 0.5rem; }
+.character-card ul { list-style-type: none; padding: 0; }
+.character-card li { margin-bottom: 0.5rem; font-size: 1.1rem; }
+.character-card strong { color: #cbd5e0; }
+
+.combat-log { background-color: #111827; padding: 1.5rem; border-radius: 8px; font-family: 'Courier New', Courier, monospace; height: 400px; overflow-y: auto; border: 1px solid #4a5568; }
+.turn-entry { margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px dashed #4a5568; line-height: 1.5; }
+.turn-number { color: #63b3ed; font-weight: bold; }
+
+.btn { display: block; width: 250px; margin: 2rem auto 0; padding: 1rem; text-align: center; background-color: #3182ce; color: white; text-decoration: none; font-size: 1.2rem; font-weight: bold; border-radius: 8px; transition: background-color 0.2s; }
+.btn:hover { background-color: #2b6cb0; }
